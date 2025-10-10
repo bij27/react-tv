@@ -1,15 +1,17 @@
 .episodes ol {
   list-style: none;
+  font-size: 20px;
 }
 
 .episodes li {
-  padding: 0.5rem;
+  padding:2rem;
+  
 }
 
-.episodes li:hover,
-.episodes li.selected {
+.episodes li:hover{
   background: #333;
   cursor: pointer;
+  transform: scale(1.2);
 }
 
 .episodes li:not(:last-child) {
@@ -19,5 +21,19 @@
 .episode-details {
   display: flex;
   flex-direction: column;
-  gap: 1ch;
+gap: 2rem;
+  margin-left: 10%;
+}
+
+h2{
+  font-size: 40px;
+  text-decoration: underline;
+}
+
+h3{
+  font-size: 40px;
+}
+
+p{
+  font-size: 18px;
 }

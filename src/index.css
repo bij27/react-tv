@@ -7,6 +7,7 @@
 html {
   color: white;
   font-family: sans-serif;
+  font-weight: 600;
 }
 
 body {
@@ -17,6 +18,10 @@ body {
   padding: 1rem;
 }
 
+h1 {
+  font-size: 50px;
+}
+
 header {
   display: flex;
   justify-content: space-between;
@@ -25,4 +30,10 @@ header {
 
 button {
   padding: 0.25rem 0.5rem;
+  width: 50%;
 }
+
+.details {
+  font-size: 25px;
+}
+

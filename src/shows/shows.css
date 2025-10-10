@@ -1,19 +1,23 @@
 .shows {
   display: flex;
+  font-size: 20px;
+  justify-content: space-around;
 }
 
 .show {
-  padding: 0 1ch;
+  padding-right: 3ch;
+  padding-left: 4ch;
 }
 
 .show:not(:last-child) {
   border-right: 1px solid white;
+  height: 2rem;
 }
 
-.show:hover,
-.show.selected {
+.show:hover {
   cursor: pointer;
   text-decoration: underline;
+  transform: scale(1.2);
 }
 
 .show-details {
